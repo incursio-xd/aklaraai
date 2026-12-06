@@ -1,0 +1,640 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LexCheck India — Contract Compliance Review Under Indian Law</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#161A33',
+        'on-primary': '#FAF6EF',
+        'primary-container': '#2B2F49',
+        'on-primary-container': '#FAF6EF',
+        'secondary': '#0E5B52',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#E6F4F1',
+        'on-secondary-container': '#003731',
+        'accent': '#E0983C',
+        'on-accent': '#161A33',
+        'accent-container': '#FFEEDF',
+        'on-accent-container': '#482A00',
+        'surface': '#FAF6EF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F4F0E9',
+        'surface-container': '#EDE8DF',
+        'surface-container-high': '#E6E2DB',
+        'on-surface': '#161A33',
+        'on-surface-variant': '#484742',
+        'outline': '#797771',
+        'outline-variant': '#D9D4CA',
+        'compliant': '#3D7A4D',
+        'on-compliant': '#FFFFFF',
+        'compliant-container': '#EBF5ED',
+        'on-compliant-container': '#105229',
+        'needs-review': '#E0983C',
+        'on-needs-review': '#161A33',
+        'needs-review-container': '#FFEEDF',
+        'on-needs-review-container': '#482A00',
+        'non-compliant': '#A3382C',
+        'on-non-compliant': '#FFFFFF',
+        'non-compliant-container': '#FFEDEA',
+        'on-non-compliant-container': '#650906',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Text:wght@600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+
+
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. Navigation Bar -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+        <a href="#" class="flex items-center gap-gutter-sm text-on-surface">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="24" height="24" rx="6" fill="#161A33"></rect>
+            <path d="M8 9H20M8 14H16M8 19H13" stroke="#FAF6EF" stroke-width="2" stroke-linecap="round"></path>
+            <circle cx="19" cy="19" r="3" fill="#E0983C"></circle>
+          </svg>
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">LexCheck India</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#problem" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Product</a>
+          <a href="#how-it-works" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">How it works</a>
+          <a href="#pricing" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Pricing</a>
+          <a href="#trust" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">About</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <!-- COMPONENT: button-primary -->
+          <a href="app-upload/ContractUpload.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-accent text-on-accent font-label text-label-lg hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Launch App</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 2. Hero Section -->
+      <section class="py-section md:py-16 border-b border-outline-variant">
+        <div class="max-w-6xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+              Know if your contract holds up — under Indian law, in minutes
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+              Clause-by-clause compliance review for employee contracts, in any industry, checked against Indian labour statutes and cited section-by-section.
+            </p>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-primary -->
+              <a href="app-upload/ContractUpload.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-accent text-on-accent font-label text-label-lg hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Launch App</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+              <!-- COMPONENT: button-secondary -->
+              <a href="#how-it-works" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded border border-secondary text-secondary bg-surface-container-lowest font-label text-label-lg hover:bg-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">See how it works</span>
+              </a>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+              Employment contracts live in V1 · Commercial &amp; B2B contracts arriving in Phase 2
+            </p>
+          </div>
+
+          <!-- Abstract geometric document illustration with highlighted clauses & status badges -->
+          <div class="lg:col-span-5">
+            <div class="relative bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg shadow-sm">
+              <!-- Subtle geometric corner linework -->
+              <svg class="absolute -top-3 -right-3 text-accent pointer-events-none" width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <path d="M12 2H46V36" stroke="currentColor" stroke-width="2"></path>
+                <circle cx="46" cy="2" r="2.5" fill="#161A33"></circle>
+              </svg>
+
+              <div class="flex items-center justify-between pb-gutter-md border-b border-outline-variant">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">description</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface">Employment_Agreement_2026.pdf</span>
+                </div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary">6 clauses</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-md pt-gutter-md">
+                <!-- Clause preview 1 -->
+                <div class="p-3 rounded bg-surface-container-low border border-outline-variant flex items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-1">
+                    <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Clause 4.2 · Post-Termination Non-Compete</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">Indian Contract Act, 1872 — S. 27</span>
+                  </div>
+                  <span data-component-id="badge-non-compliant" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-non-compliant-container text-on-non-compliant-container font-label text-label-md shrink-0">
+                    <span class="w-2 h-2 rounded-full bg-non-compliant" aria-hidden="true"></span>
+                    <span data-design-text-token="label-md">Non-Compliant</span>
+                  </span>
+                </div>
+
+                <!-- Clause preview 2 -->
+                <div class="p-3 rounded bg-surface-container-low border border-outline-variant flex items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-1">
+                    <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Clause 7.1 · Notice &amp; Payment in Lieu</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">MH Shops &amp; Est. Act — S. 18</span>
+                  </div>
+                  <span data-component-id="badge-needs-review" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-needs-review-container text-on-needs-review-container font-label text-label-md shrink-0">
+                    <span class="w-2 h-2 rounded-full bg-needs-review" aria-hidden="true"></span>
+                    <span data-design-text-token="label-md">Needs Review</span>
+                  </span>
+                </div>
+
+                <!-- Clause preview 3 -->
+                <div class="p-3 rounded bg-surface-container-low border border-outline-variant flex items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-1">
+                    <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Clause 11 · POSH Internal Committee</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">POSH Act, 2013 — S. 4 &amp; 19</span>
+                  </div>
+                  <span data-component-id="badge-compliant" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-compliant-container text-on-compliant-container font-label text-label-md shrink-0">
+                    <span class="w-2 h-2 rounded-full bg-compliant" aria-hidden="true"></span>
+                    <span data-design-text-token="label-md">Compliant</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Problem / Value Section -->
+      <section id="problem" class="py-section bg-surface-container-low border-b border-outline-variant">
+        <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance">
+              First-pass statutory checks shouldn&#39;t eat up partner hours
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              LexCheck India handles the clause-by-clause statutory grunt work so legal teams spend their time on judgment calls.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Card 1 -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="material-symbols-outlined text-headline-md text-non-compliant" aria-hidden="true">gpp_maybe</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Missed a non-compliant non-compete clause?</h3>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Post-termination restraints are flagged immediately against Section 27 of the Indian Contract Act, 1872.
+              </p>
+            </article>
+
+            <!-- Card 2 -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="material-symbols-outlined text-headline-md text-needs-review" aria-hidden="true">policy</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Unsure if that termination clause survives the new Labour Codes?</h3>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Notice periods, retrenchment terms, and state Shops &amp; Establishments variances are checked automatically.
+              </p>
+            </article>
+
+            <!-- Card 3 -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="material-symbols-outlined text-headline-md text-secondary" aria-hidden="true">schedule</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Spending hours on first-pass contract review?</h3>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Receive a structured, section-cited compliance brief in minutes instead of building manual checklists.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. How it Works (4-step flow) -->
+      <section id="how-it-works" class="py-section border-b border-outline-variant">
+        <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-on-surface">
+              How it works
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Four structured steps from raw draft to a section-cited compliance report.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-headline-md text-secondary" aria-hidden="true">upload_file</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">Step 1</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Upload your contract</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                Drop a PDF or DOCX agreement and select the relevant Indian state jurisdiction.
+              </p>
+            </div>
+
+            <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-headline-md text-secondary" aria-hidden="true">segment</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">Step 2</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Segment clauses</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                We isolate operative covenants—non-competes, notice, wages, leave, and POSH terms.
+              </p>
+            </div>
+
+            <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-headline-md text-secondary" aria-hidden="true">fact_check</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">Step 3</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Check Indian law</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                Each clause is evaluated against central statutes, Labour Codes, and state rules.
+              </p>
+            </div>
+
+            <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-headline-md text-secondary" aria-hidden="true">assignment_turned_in</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">Step 4</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Get cited report</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                Review risk flags, exact Act and Section citations, and plain-English explanations.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Feature Highlights (6 cards) -->
+      <section class="py-section bg-surface-container-low border-b border-outline-variant">
+        <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-on-surface">
+              Built for Indian statutory nuance
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              No black-box risk scores—every flag points to the underlying Act, section, and state rule. Same checks whether the employee sits in a software company, a factory floor, a retail chain, or a hospital.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">traffic</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Clause-level risk flagging</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Every operative clause is marked Compliant, Needs Review, or Non-Compliant for rapid triage.
+              </p>
+            </article>
+
+            <article class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">menu_book</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Exact Act &amp; Section citations</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Verify every finding directly against the cited statutory provision rather than trusting opaque summaries.
+              </p>
+            </article>
+
+            <article class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">work_outline</span>
+                <span data-design-text-token="label-md" class="px-2.5 py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-md">Phase 2: B2B Soon</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Employment today, commercial next</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Employment agreements are live in V1. NDAs, MSAs, and vendor agreements arrive in Phase 2.
+              </p>
+            </article>
+
+            <article class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">location_on</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">State-aware Shops &amp; Est. checks</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Accounts for state-specific rules across Maharashtra, Karnataka, Delhi, Tamil Nadu, and more.
+              </p>
+            </article>
+
+            <article class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">picture_as_pdf</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Downloadable PDF report</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Export a clean, client-ready summary with clause excerpts and citations for internal review memos.
+              </p>
+            </article>
+
+            <article class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">groups</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Built for legal teams</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Designed around how associates and in-house counsel actually read, annotate, and escalate drafts.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Sample Report Preview -->
+      <section class="py-section border-b border-outline-variant">
+        <div class="max-w-6xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance">
+              See what every clause card delivers
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Each flagged provision pairs the exact contract excerpt with a clear status badge, statutory citation, and plain-English reasoning—so you can validate the issue in seconds.
+            </p>
+            <div>
+              <a href="app-report/ComplianceReport.html" data-design-text-token="label-lg" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-secondary hover:underline">
+                <span>Inspect full sample report</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <header class="flex flex-wrap items-start justify-between gap-gutter-md pb-gutter-md border-b border-outline-variant">
+                <div>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Post-Termination Non-Compete Covenant</h3>
+                  <p data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary mt-1">Indian Contract Act, 1872 — Section 27</p>
+                </div>
+                <span data-component-id="badge-non-compliant" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-non-compliant-container text-on-non-compliant-container border border-non-compliant/25 font-label text-label-md">
+                  <span class="w-2 h-2 rounded-full bg-non-compliant" aria-hidden="true"></span>
+                  <span data-design-text-token="label-md">Non-Compliant</span>
+                </span>
+              </header>
+
+              <blockquote class="p-gutter-md rounded bg-surface-container-low border border-outline-variant">
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface italic">
+                  &#34;For a period of twenty-four (24) months following termination of employment for any reason, the Employee shall not directly or indirectly engage with any competing business within India.&#34;
+                </p>
+              </blockquote>
+
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Under Section 27 of the Indian Contract Act, 1872, post-employment non-compete restrictions are void as a restraint of trade, regardless of how narrowly tailored the duration or territory is. Consider limiting the restraint strictly to the active term of employment and relying on confidentiality and non-solicitation covenants post-exit.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Trust & Credibility Section -->
+      <section id="trust" class="py-section bg-surface-container-low border-b border-outline-variant">
+        <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg md:p-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+            <div class="flex items-start gap-gutter-md max-w-3xl">
+              <span class="material-symbols-outlined text-headline-lg text-secondary shrink-0 mt-1" aria-hidden="true">verified_user</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+                  An informational tool, not legal advice
+                </h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  LexCheck India is an informational compliance-screening tool and does not constitute legal advice or create an attorney-client relationship. Every finding includes exact statutory citations so qualified counsel can make the final judgment call. Documents are processed securely in-session and never used for model training.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Employment Statutes Covered (V1)</h3>
+                <span class="px-2.5 py-1 rounded-full bg-compliant-container text-on-compliant-container font-label text-label-md">Live Now</span>
+              </div>
+              <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-on-surface-variant">
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-secondary shrink-0" aria-hidden="true"></span>
+                  <span>State Shops &amp; Establishments Acts (MH, KA, DL, TN, TS)</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-secondary shrink-0" aria-hidden="true"></span>
+                  <span>Industrial Relations Code, 2020 &amp; Labour Codes</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-secondary shrink-0" aria-hidden="true"></span>
+                  <span>Payment of Wages Act, 1936</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-secondary shrink-0" aria-hidden="true"></span>
+                  <span>Sexual Harassment of Women at Workplace (POSH) Act, 2013</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-secondary shrink-0" aria-hidden="true"></span>
+                  <span>Maternity Benefit (Amendment) Act, 2017</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Commercial &amp; B2B Statutes (Phase 2)</h3>
+                <span class="px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label text-label-md">Coming Soon</span>
+              </div>
+              <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-on-surface-variant">
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-outline shrink-0" aria-hidden="true"></span>
+                  <span>Indian Contract Act, 1872 (Indemnity, Damages, Restraints)</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-outline shrink-0" aria-hidden="true"></span>
+                  <span>Companies Act, 2013 (Related-Party &amp; Authority Provisions)</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-outline shrink-0" aria-hidden="true"></span>
+                  <span>Indian Stamp Act, 1899 &amp; State Stamp Schedules</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-outline shrink-0" aria-hidden="true"></span>
+                  <span>Competition Act, 2002 (Exclusivity &amp; Resale Clauses)</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Pricing Teaser -->
+      <section id="pricing" class="py-section border-b border-outline-variant">
+        <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-on-surface">
+                Transparent team pricing
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Start with a single employment contract or equip your whole legal team.
+              </p>
+            </div>
+            <a href="app-upload/ContractUpload.html" data-design-text-token="label-lg" class="font-label text-label-lg text-secondary hover:underline">
+              See full pricing →
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Solo Counsel</h3>
+                <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums">₹2,400 <span class="text-body-sm font-body text-on-surface-variant">/ month</span></p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Up to 10 employment contract reviews per month with full PDF export.</p>
+              </div>
+              <a href="app-upload/ContractUpload.html" class="w-full py-2.5 px-gutter-md rounded border border-secondary text-secondary text-center font-label text-label-lg hover:bg-secondary-container transition-colors duration-state-change">
+                Start review
+              </a>
+            </article>
+
+            <article class="h-full bg-surface-container-lowest border-2 border-primary rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Law Firm &amp; In-House</h3>
+                  <span class="px-2.5 py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-md">Recommended</span>
+                </div>
+                <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums">₹8,500 <span class="text-body-sm font-body text-on-surface-variant">/ month</span></p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Up to 50 reviews / month, 5 team seats, and all state Shops &amp; Est. checks.</p>
+              </div>
+              <a href="app-upload/ContractUpload.html" class="w-full py-2.5 px-gutter-md rounded bg-accent text-on-accent text-center font-label text-label-lg hover:opacity-90 transition-colors duration-state-change">
+                Launch App
+              </a>
+            </article>
+
+            <article class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Enterprise Legal</h3>
+                <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Custom</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Unlimited volume, custom internal playbook rules, and early Phase 2 B2B access.</p>
+              </div>
+              <a href="#trust" class="w-full py-2.5 px-gutter-md rounded border border-secondary text-secondary text-center font-label text-label-lg hover:bg-secondary-container transition-colors duration-state-change">
+                Contact team
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. Final CTA Section -->
+      <section class="py-section bg-primary text-on-primary">
+        <div class="max-w-4xl mx-auto px-page-margin text-center flex flex-col items-center gap-gutter-lg">
+          <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-on-primary text-balance">
+            Know if your contract holds up — under Indian law, in minutes
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-primary/80 max-w-xl text-pretty">
+            Upload an employment agreement and get a clause-by-clause compliance report with exact statutory citations.
+          </p>
+          <a href="app-upload/ContractUpload.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-accent text-on-accent font-label text-label-lg hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Launch App</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 10. Footer -->
+    <footer class="bg-surface-container-low border-t border-outline-variant py-gutter-xl">
+      <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <svg width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="24" height="24" rx="6" fill="#161A33"></rect>
+              <path d="M8 9H20M8 14H16M8 19H13" stroke="#FAF6EF" stroke-width="2" stroke-linecap="round"></path>
+              <circle cx="19" cy="19" r="3" fill="#E0983C"></circle>
+            </svg>
+            <span data-design-text-token="title-sm" class="font-headline text-title-sm text-on-surface">LexCheck India</span>
+          </div>
+
+          <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-gutter-lg">
+            <a href="#problem" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Product</a>
+            <a href="#pricing" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Pricing</a>
+            <a href="#trust" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">About</a>
+            <a href="#trust" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Contact</a>
+            <a href="#trust" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Privacy Policy</a>
+            <a href="#trust" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Terms</a>
+          </nav>
+        </div>
+
+        <div class="pt-gutter-md border-t border-outline-variant">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+            LexCheck India is an informational tool and does not constitute legal advice.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

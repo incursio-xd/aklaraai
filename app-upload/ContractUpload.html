@@ -1,0 +1,409 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upload Contract — LexCheck India</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#161A33',
+        'on-primary': '#FAF6EF',
+        'primary-container': '#2B2F49',
+        'on-primary-container': '#FAF6EF',
+        'secondary': '#0E5B52',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#E6F4F1',
+        'on-secondary-container': '#003731',
+        'accent': '#E0983C',
+        'on-accent': '#161A33',
+        'accent-container': '#FFEEDF',
+        'on-accent-container': '#482A00',
+        'surface': '#FAF6EF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F4F0E9',
+        'surface-container': '#EDE8DF',
+        'surface-container-high': '#E6E2DB',
+        'on-surface': '#161A33',
+        'on-surface-variant': '#484742',
+        'outline': '#797771',
+        'outline-variant': '#D9D4CA',
+        'compliant': '#3D7A4D',
+        'on-compliant': '#FFFFFF',
+        'compliant-container': '#EBF5ED',
+        'on-compliant-container': '#105229',
+        'needs-review': '#E0983C',
+        'on-needs-review': '#161A33',
+        'needs-review-container': '#FFEEDF',
+        'on-needs-review-container': '#482A00',
+        'non-compliant': '#A3382C',
+        'on-non-compliant': '#FFFFFF',
+        'non-compliant-container': '#FFEDEA',
+        'on-non-compliant-container': '#650906',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Text:wght@600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- App Header Shell -->
+    <header class="bg-surface border-b border-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <a href="../index.html" class="flex items-center gap-gutter-sm text-on-surface">
+            <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="24" height="24" rx="6" fill="#161A33"></rect>
+              <path d="M8 9H20M8 14H16M8 19H13" stroke="#FAF6EF" stroke-width="2" stroke-linecap="round"></path>
+              <circle cx="19" cy="19" r="3" fill="#E0983C"></circle>
+            </svg>
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">LexCheck India</span>
+          </a>
+          <span class="hidden sm:inline-block px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label text-label-md">Compliance Workspace</span>
+        </div>
+
+        <a href="../index.html" data-design-text-token="label-lg" class="inline-flex items-center gap-1.5 font-label text-label-lg text-secondary hover:underline">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span>Overview</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Centered Workspace -->
+    <main class="flex-1 flex items-center justify-center px-page-margin py-section">
+      <div class="w-full max-w-xl">
+
+        <!-- Screen 1: Upload Card -->
+        <section id="upload-panel" aria-labelledby="upload-title" class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h1 id="upload-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
+              Upload a contract for compliance review
+            </h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Checked clause-by-clause against Indian labour statutes and state Shops &amp; Establishments rules.
+            </p>
+          </div>
+
+          <!-- Drag-and-drop zone -->
+          <div id="drop-zone" role="button" tabindex="0" class="border-2 border-dashed border-outline-variant hover:border-secondary rounded-md bg-surface-container-low p-gutter-xl text-center cursor-pointer transition-colors duration-state-change flex flex-col items-center gap-gutter-sm">
+            <input id="file-input" type="file" accept=".pdf,.docx" class="sr-only">
+            <span class="material-symbols-outlined text-display-md text-secondary" aria-hidden="true">upload_file</span>
+            <p id="drop-label" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">
+              Drop your contract here, or browse
+            </p>
+            <p id="drop-sub" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+              Accepts PDF or DOCX up to 15 MB
+            </p>
+            <button id="sample-btn" type="button" class="mt-gutter-xs inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-outline-variant bg-surface-container-lowest text-secondary font-label text-label-md hover:bg-secondary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-sm" aria-hidden="true">description</span>
+              <span>Load sample employment agreement</span>
+            </button>
+          </div>
+
+          <!-- Dropdowns -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <!-- COMPONENT: select-native -->
+            <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Contract type</span>
+              <select id="contract-type" class="w-full rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-body text-body-md px-3 py-2.5 focus:border-primary focus:ring-1 focus:ring-primary">
+                <option value="employment" selected>Employment Agreement</option>
+                <option value="commercial" disabled>Commercial / B2B — Coming soon</option>
+              </select>
+            </label>
+
+            <!-- COMPONENT: select-native -->
+            <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">State (Shops &amp; Est. Act)</span>
+              <select id="state-select" class="w-full rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-body text-body-md px-3 py-2.5 focus:border-primary focus:ring-1 focus:ring-primary">
+                <option value="Maharashtra" selected>Maharashtra</option>
+                <option value="Karnataka">Karnataka</option>
+                <option value="Delhi NCT">Delhi NCT</option>
+                <option value="Tamil Nadu">Tamil Nadu</option>
+                <option value="Telangana">Telangana</option>
+                <option value="Gujarat">Gujarat</option>
+              </select>
+            </label>
+          </div>
+
+          <!-- Contract Details -->
+          <div class="flex flex-col gap-gutter-md pt-gutter-xs border-t border-outline-variant">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Contract details</span>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <!-- COMPONENT: select-native -->
+              <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Employee category</span>
+                <select id="employee-category" class="w-full rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-body text-body-md px-3 py-2.5 focus:border-primary focus:ring-1 focus:ring-primary">
+                  <option value="workman" selected>Workman</option>
+                  <option value="supervisory-managerial">Supervisory / Managerial</option>
+                </select>
+              </label>
+
+              <!-- COMPONENT: select-native -->
+              <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Employment type</span>
+                <select id="employment-type" class="w-full rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-body text-body-md px-3 py-2.5 focus:border-primary focus:ring-1 focus:ring-primary">
+                  <option value="permanent" selected>Permanent</option>
+                  <option value="fixed-term">Fixed-term</option>
+                  <option value="probationary">Probationary</option>
+                  <option value="intern">Intern</option>
+                  <option value="contractor">Contractor</option>
+                </select>
+              </label>
+
+              <!-- Salary (text input, label-md) -->
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Monthly gross salary (₹)</span>
+                <div class="relative">
+                  <span class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 font-mono text-mono-sm text-on-surface-variant">₹</span>
+                  <input id="monthly-salary" type="number" inputmode="numeric" min="0" step="1000" placeholder="e.g. 85000" class="w-full rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-body text-body-md pl-7 pr-3 py-2.5 focus:border-primary focus:ring-1 focus:ring-primary">
+                </div>
+              </label>
+
+              <!-- COMPONENT: select-native -->
+              <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Company headcount</span>
+                <select id="headcount-band" class="w-full rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-body text-body-md px-3 py-2.5 focus:border-primary focus:ring-1 focus:ring-primary">
+                  <option value="under-10">Under 10</option>
+                  <option value="10-49" selected>10–49</option>
+                  <option value="50-plus">50 or more</option>
+                </select>
+              </label>
+            </div>
+
+            <!-- Yes/No toggles -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm px-gutter-md py-2.5 rounded border border-outline-variant bg-surface-container-lowest">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Includes a non-compete clause?</span>
+                <div class="toggle-group inline-flex rounded-full border border-outline-variant overflow-hidden shrink-0" data-field="has-non-compete" data-value="unsure">
+                  <button type="button" data-val="yes" class="toggle-opt px-3 py-1 font-label text-label-sm text-on-surface-variant hover:bg-surface-container-low transition-colors duration-state-change">Yes</button>
+                  <button type="button" data-val="no" class="toggle-opt px-3 py-1 font-label text-label-sm text-on-surface-variant border-l border-outline-variant hover:bg-surface-container-low transition-colors duration-state-change">No</button>
+                  <button type="button" data-val="unsure" class="toggle-opt px-3 py-1 font-label text-label-sm bg-secondary text-on-secondary border-l border-outline-variant">Unsure</button>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between gap-gutter-sm px-gutter-md py-2.5 rounded border border-outline-variant bg-surface-container-lowest">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">References a POSH policy?</span>
+                <div class="toggle-group inline-flex rounded-full border border-outline-variant overflow-hidden shrink-0" data-field="has-posh-policy" data-value="unsure">
+                  <button type="button" data-val="yes" class="toggle-opt px-3 py-1 font-label text-label-sm text-on-surface-variant hover:bg-surface-container-low transition-colors duration-state-change">Yes</button>
+                  <button type="button" data-val="no" class="toggle-opt px-3 py-1 font-label text-label-sm text-on-surface-variant border-l border-outline-variant hover:bg-surface-container-low transition-colors duration-state-change">No</button>
+                  <button type="button" data-val="unsure" class="toggle-opt px-3 py-1 font-label text-label-sm bg-secondary text-on-secondary border-l border-outline-variant">Unsure</button>
+                </div>
+              </div>
+            </div>
+
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+              These details route your contract to the right statutory checks and narrow down the clause review — they don't replace reading the document itself.
+            </p>
+          </div>
+
+          <!-- Primary Action -->
+          <div class="flex flex-col gap-gutter-sm">
+            <!-- COMPONENT: button-primary-disabled -->
+            <button id="analyze-btn" data-component-id="button-primary-disabled" data-component-type="button" data-component-variant="primary" type="button" disabled class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-surface-container-high border border-outline-variant text-on-surface-variant cursor-not-allowed font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Analyze Contract</span>
+            </button>
+
+            <div class="flex items-center justify-center gap-1.5 text-on-surface-variant">
+              <span class="material-symbols-outlined text-title-sm text-secondary" aria-hidden="true">lock</span>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-center">
+                Your document is processed securely and not stored beyond this session.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Screen 2: Processing State (shown on Analyze click) -->
+        <section id="processing-panel" aria-live="polite" class="hidden bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+          <div class="flex items-center gap-gutter-md">
+            <div class="w-10 h-10 rounded-full bg-accent-container flex items-center justify-center text-on-accent-container shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">hourglass_top</span>
+            </div>
+            <div>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Reviewing contract</h2>
+              <p id="processing-filename" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">Employment_Agreement_Senior_Associate_MH.pdf</p>
+            </div>
+          </div>
+
+          <ol class="flex flex-col gap-gutter-md">
+            <li id="step-1" class="flex items-center gap-gutter-sm font-body text-body-md text-on-surface">
+              <span class="material-symbols-outlined text-title-lg text-compliant" aria-hidden="true">check_circle</span>
+              <span>Segmenting clauses…</span>
+            </li>
+            <li id="step-2" class="flex items-center gap-gutter-sm font-body text-body-md text-on-surface-variant">
+              <span class="material-symbols-outlined text-title-lg text-accent" aria-hidden="true">pending</span>
+              <span>Checking against Indian labour law…</span>
+            </li>
+            <li id="step-3" class="flex items-center gap-gutter-sm font-body text-body-md text-on-surface-variant">
+              <span class="material-symbols-outlined text-title-lg text-outline" aria-hidden="true">radio_button_unchecked</span>
+              <span>Preparing your report…</span>
+            </li>
+          </ol>
+
+          <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Opening report automatically…</span>
+            <a href="../app-report/ComplianceReport.html" data-design-text-token="label-lg" class="font-label text-label-lg text-secondary hover:underline">View report now →</a>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Persistent Disclaimer Footer -->
+    <footer class="border-t border-outline-variant bg-surface-container-low py-gutter-md">
+      <div class="max-w-6xl mx-auto px-page-margin text-center">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+          LexCheck India is an informational tool and does not constitute legal advice.
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var dropZone = document.getElementById('drop-zone');
+      var fileInput = document.getElementById('file-input');
+      var dropLabel = document.getElementById('drop-label');
+      var dropSub = document.getElementById('drop-sub');
+      var sampleBtn = document.getElementById('sample-btn');
+      var analyzeBtn = document.getElementById('analyze-btn');
+      var uploadPanel = document.getElementById('upload-panel');
+      var processingPanel = document.getElementById('processing-panel');
+      var processingFilename = document.getElementById('processing-filename');
+      var selectedFileName = '';
+
+      function enableAnalyze(name) {
+        selectedFileName = name;
+        dropLabel.textContent = name;
+        dropSub.textContent = 'Ready for clause-by-clause review';
+        analyzeBtn.disabled = false;
+        analyzeBtn.setAttribute('data-component-id', 'button-primary');
+        analyzeBtn.className = 'w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-accent text-on-accent font-label text-label-lg hover:opacity-90 cursor-pointer transition-colors duration-state-change ease-state-change';
+      }
+
+      document.querySelectorAll('.toggle-group').forEach(function (group) {
+        group.querySelectorAll('.toggle-opt').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            group.setAttribute('data-value', btn.getAttribute('data-val'));
+            group.querySelectorAll('.toggle-opt').forEach(function (b, i) {
+              var isActive = b === btn;
+              b.className = 'toggle-opt px-3 py-1 font-label text-label-sm transition-colors duration-state-change' +
+                (i > 0 ? ' border-l border-outline-variant' : '') +
+                (isActive ? ' bg-secondary text-on-secondary' : ' text-on-surface-variant hover:bg-surface-container-low');
+            });
+          });
+        });
+      });
+
+      dropZone.addEventListener('click', function (e) {
+        if (e.target.closest('#sample-btn')) return;
+        fileInput.click();
+      });
+
+      fileInput.addEventListener('change', function () {
+        if (fileInput.files && fileInput.files[0]) {
+          enableAnalyze(fileInput.files[0].name);
+        }
+      });
+
+      sampleBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        enableAnalyze('Employment_Agreement_Senior_Associate_MH.pdf');
+      });
+
+      analyzeBtn.addEventListener('click', function () {
+        if (analyzeBtn.disabled) return;
+        processingFilename.textContent = selectedFileName || 'Employment_Agreement_Senior_Associate_MH.pdf';
+        uploadPanel.classList.add('hidden');
+        processingPanel.classList.remove('hidden');
+
+        setTimeout(function () {
+          var s2 = document.getElementById('step-2');
+          s2.className = 'flex items-center gap-gutter-sm font-body text-body-md text-on-surface';
+          s2.querySelector('.material-symbols-outlined').textContent = 'check_circle';
+          s2.querySelector('.material-symbols-outlined').className = 'material-symbols-outlined text-title-lg text-compliant';
+
+          var s3 = document.getElementById('step-3');
+          s3.className = 'flex items-center gap-gutter-sm font-body text-body-md text-on-surface';
+          s3.querySelector('.material-symbols-outlined').textContent = 'pending';
+          s3.querySelector('.material-symbols-outlined').className = 'material-symbols-outlined text-title-lg text-accent';
+        }, 750);
+
+        setTimeout(function () {
+          window.location.href = '../app-report/ComplianceReport.html';
+        }, 1600);
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,415 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compliance Report — LexCheck India</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#161A33',
+        'on-primary': '#FAF6EF',
+        'primary-container': '#2B2F49',
+        'on-primary-container': '#FAF6EF',
+        'secondary': '#0E5B52',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#E6F4F1',
+        'on-secondary-container': '#003731',
+        'accent': '#E0983C',
+        'on-accent': '#161A33',
+        'accent-container': '#FFEEDF',
+        'on-accent-container': '#482A00',
+        'surface': '#FAF6EF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F4F0E9',
+        'surface-container': '#EDE8DF',
+        'surface-container-high': '#E6E2DB',
+        'on-surface': '#161A33',
+        'on-surface-variant': '#484742',
+        'outline': '#797771',
+        'outline-variant': '#D9D4CA',
+        'compliant': '#3D7A4D',
+        'on-compliant': '#FFFFFF',
+        'compliant-container': '#EBF5ED',
+        'on-compliant-container': '#105229',
+        'needs-review': '#E0983C',
+        'on-needs-review': '#161A33',
+        'needs-review-container': '#FFEEDF',
+        'on-needs-review-container': '#482A00',
+        'non-compliant': '#A3382C',
+        'on-non-compliant': '#FFFFFF',
+        'non-compliant-container': '#FFEDEA',
+        'on-non-compliant-container': '#650906',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Text:wght@600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- App Header Shell (matches Upload Screen) -->
+    <header class="bg-surface border-b border-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin py-3 flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <a href="../index.html" class="flex items-center gap-gutter-sm text-on-surface">
+            <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="24" height="24" rx="6" fill="#161A33"></rect>
+              <path d="M8 9H20M8 14H16M8 19H13" stroke="#FAF6EF" stroke-width="2" stroke-linecap="round"></path>
+              <circle cx="19" cy="19" r="3" fill="#E0983C"></circle>
+            </svg>
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface whitespace-nowrap">LexCheck India</span>
+          </a>
+          <span class="hidden sm:inline-block px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label text-label-md">Compliance Workspace</span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <a href="../app-upload/ContractUpload.html" data-design-text-token="label-lg" class="font-label text-label-lg text-secondary hover:underline whitespace-nowrap">
+            Analyze another contract
+          </a>
+          <!-- COMPONENT: button-with-icon -->
+          <button id="download-pdf-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg">Download PDF report</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Report Summary Bar -->
+    <section aria-label="Report summary" class="bg-surface-container-low border-b border-outline-variant py-gutter-lg">
+      <div class="max-w-6xl mx-auto px-page-margin flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+              Employment_Agreement_Senior_Associate_MH.pdf
+            </h1>
+            <span class="px-2.5 py-0.5 rounded-full bg-surface-container-lowest border border-outline-variant font-label text-label-md text-on-surface-variant">
+              Maharashtra · Employment
+            </span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant tabular-nums">
+            <span class="font-semibold text-compliant">3 compliant</span> · <span class="font-semibold text-on-needs-review-container">2 needs review</span> · <span class="font-semibold text-non-compliant">1 non-compliant</span>
+          </p>
+        </div>
+
+        <!-- Stacked Status Bar Visual -->
+        <div class="w-full md:w-72 flex flex-col gap-gutter-xs">
+          <div class="w-full h-3 rounded-full overflow-hidden flex bg-surface-container-high" role="img" aria-label="3 compliant, 2 needs review, 1 non-compliant">
+            <div class="bg-compliant h-full" style="width: 50%"></div>
+            <div class="bg-needs-review h-full" style="width: 33.33%"></div>
+            <div class="bg-non-compliant h-full" style="width: 16.67%"></div>
+          </div>
+          <div class="flex items-center justify-between font-mono text-mono-sm text-on-surface-variant tabular-nums">
+            <span>6 clauses analyzed</span>
+            <span>50% clear</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Two-Pane Report Workspace -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-page-margin py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+      <!-- Left Sidebar: Clause List -->
+      <aside aria-label="Detected clauses" class="lg:col-span-4 bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden">
+        <div class="px-gutter-md py-3 border-b border-outline-variant bg-surface-container-low flex items-center justify-between">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Detected Clauses</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">6</span>
+        </div>
+
+        <nav id="clause-nav" class="flex flex-col divide-y divide-outline-variant">
+          <button type="button" data-clause="0" class="clause-tab w-full text-left px-gutter-md py-3.5 bg-surface-container-low flex items-center justify-between gap-gutter-sm hover:bg-surface-container-low transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span class="w-2.5 h-2.5 rounded-full bg-non-compliant shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Post-Termination Non-Compete</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant shrink-0">§ 4.2</span>
+          </button>
+
+          <button type="button" data-clause="1" class="clause-tab w-full text-left px-gutter-md py-3.5 bg-surface-container-lowest flex items-center justify-between gap-gutter-sm hover:bg-surface-container-low transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span class="w-2.5 h-2.5 rounded-full bg-needs-review shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Notice Period &amp; Pay in Lieu</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant shrink-0">§ 7.1</span>
+          </button>
+
+          <button type="button" data-clause="2" class="clause-tab w-full text-left px-gutter-md py-3.5 bg-surface-container-lowest flex items-center justify-between gap-gutter-sm hover:bg-surface-container-low transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span class="w-2.5 h-2.5 rounded-full bg-needs-review shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Termination Without Cause</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant shrink-0">§ 8.3</span>
+          </button>
+
+          <button type="button" data-clause="3" class="clause-tab w-full text-left px-gutter-md py-3.5 bg-surface-container-lowest flex items-center justify-between gap-gutter-sm hover:bg-surface-container-low transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span class="w-2.5 h-2.5 rounded-full bg-compliant shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">POSH Internal Committee</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant shrink-0">§ 11.1</span>
+          </button>
+
+          <button type="button" data-clause="4" class="clause-tab w-full text-left px-gutter-md py-3.5 bg-surface-container-lowest flex items-center justify-between gap-gutter-sm hover:bg-surface-container-low transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span class="w-2.5 h-2.5 rounded-full bg-compliant shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Maternity Leave &amp; Benefits</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant shrink-0">§ 12.4</span>
+          </button>
+
+          <button type="button" data-clause="5" class="clause-tab w-full text-left px-gutter-md py-3.5 bg-surface-container-lowest flex items-center justify-between gap-gutter-sm hover:bg-surface-container-low transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span class="w-2.5 h-2.5 rounded-full bg-compliant shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Wage Deductions &amp; Timing</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant shrink-0">§ 5.2</span>
+          </button>
+        </nav>
+      </aside>
+
+      <!-- Main Panel: Selected Clause Detail -->
+      <section aria-label="Clause analysis" class="lg:col-span-8 flex flex-col gap-gutter-lg">
+        <article id="clause-card" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+          <header class="flex flex-wrap items-start justify-between gap-gutter-md pb-gutter-md border-b border-outline-variant">
+            <div class="flex flex-col gap-1">
+              <h2 id="clause-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
+                Post-Termination Non-Compete
+              </h2>
+              <p id="clause-citation" data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">
+                Indian Contract Act, 1872 — Section 27
+              </p>
+            </div>
+
+            <span id="clause-badge" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-non-compliant-container text-on-non-compliant-container border border-non-compliant/25 font-label text-label-md">
+              <span id="clause-badge-dot" class="w-2 h-2 rounded-full bg-non-compliant" aria-hidden="true"></span>
+              <span id="clause-badge-text" data-design-text-token="label-md">Non-Compliant</span>
+            </span>
+          </header>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Original Clause Text</span>
+            <blockquote class="p-gutter-md rounded bg-surface-container-low border border-outline-variant">
+              <p id="clause-quote" data-design-text-token="body-md" class="font-body text-body-md text-on-surface italic text-pretty">
+                &#34;4.2 For a period of twenty-four (24) months following termination of employment for any reason, the Employee shall not directly or indirectly engage with, advise, or render services to any competing business within India.&#34;
+              </p>
+            </blockquote>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Compliance Assessment</span>
+            <p id="clause-explanation" data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty max-w-prose">
+              Post-employment non-compete covenants are void in India under Section 27 of the Indian Contract Act, 1872, as an unlawful restraint of trade. Indian courts do not enforce post-termination non-competes against employees regardless of reasonableness in duration or geography.
+            </p>
+          </div>
+
+          <div class="p-gutter-md rounded bg-secondary-container border border-secondary/20 flex flex-col gap-1">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-secondary-container">Suggested Fix Direction</span>
+            <p id="clause-fix" data-design-text-token="body-sm" class="font-body text-body-sm text-on-secondary-container text-pretty">
+              Restrict the non-compete covenant strictly to the active term of employment, and rely on tailored confidentiality and non-solicitation clauses post-exit.
+            </p>
+          </div>
+        </article>
+
+        <!-- PDF Toast Feedback (hidden by default) -->
+        <div id="pdf-toast" role="status" class="hidden p-gutter-md rounded-md bg-primary text-on-primary flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-accent" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md">Compliance report prepared for PDF export.</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Persistent Small-Print Disclaimer Footer -->
+    <footer class="border-t border-outline-variant bg-surface-container-low py-gutter-md">
+      <div class="max-w-6xl mx-auto px-page-margin text-center">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+          This report is generated for informational purposes only and does not constitute legal advice.
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var clauses = [
+        {
+          heading: 'Post-Termination Non-Compete',
+          citation: 'Indian Contract Act, 1872 — Section 27',
+          status: 'Non-Compliant',
+          badgeClass: 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-non-compliant-container text-on-non-compliant-container border border-non-compliant/25 font-label text-label-md',
+          dotClass: 'w-2 h-2 rounded-full bg-non-compliant',
+          quote: '"4.2 For a period of twenty-four (24) months following termination of employment for any reason, the Employee shall not directly or indirectly engage with, advise, or render services to any competing business within India."',
+          explanation: 'Post-employment non-compete covenants are void in India under Section 27 of the Indian Contract Act, 1872, as an unlawful restraint of trade. Indian courts do not enforce post-termination non-competes against employees regardless of reasonableness in duration or geography.',
+          fix: 'Restrict the non-compete covenant strictly to the active term of employment, and rely on tailored confidentiality and non-solicitation clauses post-exit.'
+        },
+        {
+          heading: 'Notice Period & Pay in Lieu',
+          citation: 'Maharashtra Shops & Establishments Act, 2017 — Section 18',
+          status: 'Needs Review',
+          badgeClass: 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-needs-review-container text-on-needs-review-container border border-needs-review/30 font-label text-label-md',
+          dotClass: 'w-2 h-2 rounded-full bg-needs-review',
+          quote: '"7.1 Either party may terminate this Agreement by giving ninety (90) days prior written notice, or at the Company\'s sole discretion, salary in lieu of notice."',
+          explanation: 'While a 90-day notice period is common for senior roles, asymmetric discretion for pay in lieu and potential overlap with statutory retrenchment notice under Maharashtra rules require verification based on the employee\'s role classification.',
+          fix: 'Clarify whether the employee qualifies as a "workman" or supervisory/managerial staff, and ensure earned leave encashment is addressed alongside notice pay.'
+        },
+        {
+          heading: 'Termination Without Cause',
+          citation: 'Industrial Relations Code, 2020 — Chapter IV',
+          status: 'Needs Review',
+          badgeClass: 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-needs-review-container text-on-needs-review-container border border-needs-review/30 font-label text-label-md',
+          dotClass: 'w-2 h-2 rounded-full bg-needs-review',
+          quote: '"8.3 The Company may terminate employment at any time without assigning any reason, effective immediately upon written communication."',
+          explanation: 'Immediate termination without cause or reason risks challenge if the employee falls within protected statutory categories, where retrenchment compensation and prior notice apply.',
+          fix: 'Tie without-cause termination explicitly to the contractual notice period or payment in lieu, and carve out statutory dues.'
+        },
+        {
+          heading: 'POSH Internal Committee',
+          citation: 'POSH Act, 2013 — Section 4 & Section 19',
+          status: 'Compliant',
+          badgeClass: 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-compliant-container text-on-compliant-container border border-compliant/20 font-label text-label-md',
+          dotClass: 'w-2 h-2 rounded-full bg-compliant',
+          quote: '"11.1 The Employee agrees to abide by the Company\'s Prevention of Sexual Harassment Policy and acknowledges access to the Internal Committee constituted under the POSH Act, 2013."',
+          explanation: 'The clause properly references the statutory Internal Committee mechanism and employee obligations under Sections 4 and 19 of the Sexual Harassment of Women at Workplace Act, 2013.',
+          fix: 'No change required. Ensure the Internal Committee contact details are attached in the onboarding schedule.'
+        },
+        {
+          heading: 'Maternity Leave & Benefits',
+          citation: 'Maternity Benefit (Amendment) Act, 2017 — Section 5',
+          status: 'Compliant',
+          badgeClass: 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-compliant-container text-on-compliant-container border border-compliant/20 font-label text-label-md',
+          dotClass: 'w-2 h-2 rounded-full bg-compliant',
+          quote: '"12.4 Eligible employees shall receive twenty-six (26) weeks of paid maternity leave in accordance with the Maternity Benefit (Amendment) Act, 2017."',
+          explanation: 'The 26-week paid leave entitlement matches the statutory floor for the first two children under Section 5 of the amended Act.',
+          fix: 'No change required.'
+        },
+        {
+          heading: 'Wage Deductions & Timing',
+          citation: 'Payment of Wages Act, 1936 — Section 7',
+          status: 'Compliant',
+          badgeClass: 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-compliant-container text-on-compliant-container border border-compliant/20 font-label text-label-md',
+          dotClass: 'w-2 h-2 rounded-full bg-compliant',
+          quote: '"5.2 Monthly remuneration shall be disbursed by the 7th day of the succeeding month, subject only to statutory tax and provident fund deductions."',
+          explanation: 'Disbursement by the 7th day and restricting deductions strictly to statutory withholdings align with Section 7 of the Payment of Wages Act, 1936.',
+          fix: 'No change required.'
+        }
+      ];
+
+      var tabs = document.querySelectorAll('.clause-tab');
+      var headingEl = document.getElementById('clause-heading');
+      var citationEl = document.getElementById('clause-citation');
+      var badgeEl = document.getElementById('clause-badge');
+      var badgeDotEl = document.getElementById('clause-badge-dot');
+      var badgeTextEl = document.getElementById('clause-badge-text');
+      var quoteEl = document.getElementById('clause-quote');
+      var explanationEl = document.getElementById('clause-explanation');
+      var fixEl = document.getElementById('clause-fix');
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var idx = parseInt(tab.getAttribute('data-clause'), 10);
+          var c = clauses[idx];
+          if (!c) return;
+
+          tabs.forEach(function (t) {
+            t.classList.remove('bg-surface-container-low');
+            t.classList.add('bg-surface-container-lowest');
+          });
+          tab.classList.remove('bg-surface-container-lowest');
+          tab.classList.add('bg-surface-container-low');
+
+          headingEl.textContent = c.heading;
+          citationEl.textContent = c.citation;
+          badgeEl.className = c.badgeClass;
+          badgeDotEl.className = c.dotClass;
+          badgeTextEl.textContent = c.status;
+          quoteEl.textContent = c.quote;
+          explanationEl.textContent = c.explanation;
+          fixEl.textContent = c.fix;
+        });
+      });
+
+      var downloadBtn = document.getElementById('download-pdf-btn');
+      var toast = document.getElementById('pdf-toast');
+      downloadBtn.addEventListener('click', function () {
+        toast.classList.remove('hidden');
+        setTimeout(function () {
+          toast.classList.add('hidden');
+        }, 3000);
+      });
+    })();
+  </script>
+
+
+</body></html>
